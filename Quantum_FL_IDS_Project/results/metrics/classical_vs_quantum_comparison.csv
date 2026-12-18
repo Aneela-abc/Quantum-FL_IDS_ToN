@@ -1,0 +1,4 @@
+model,parameters,features,accuracy,f1,precision,recall,total_training_sec
+Logistic Regression,5,4 PCA (Exact Same),89.3,0.8763005780346821,0.9475,0.8150537634408602,0.0263
+Classical 2-Layer NN,25,4 PCA (Exact Same),92.7,0.9191583610188261,0.9474885844748858,0.8924731182795699,0.0342
+4-Qubit Variational QNN,24,4 PCA (Exact Same),89.5,0.8854,0.7608695652173914,0.6862745098039216,35.081

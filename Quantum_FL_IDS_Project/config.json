@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "n_clients": 5,
+  "federated_rounds": 8,
+  "local_epochs": 1,
+  "batch_size": 100,
+  "learning_rate": 0.1,
+  "n_qubits": 4,
+  "qnn_layers": 2,
+  "trainable_parameters": 24,
+  "attack_client": 0,
+  "scale_attack_factor": 10.0,
+  "aggregation": "fedavg",
+  "security_mode": "hybrid",
+  "classical_kem": "X25519",
+  "pqc_kem": "ML-KEM-768 (Kyber-768, FIPS 203)",
+  "classical_sig": "Ed25519",
+  "pqc_sig": "ML-DSA-65 (Dilithium3, FIPS 204)",
+  "kdf": "HKDF-SHA256",
+  "symmetric_cipher": "AES-256-GCM"
+}

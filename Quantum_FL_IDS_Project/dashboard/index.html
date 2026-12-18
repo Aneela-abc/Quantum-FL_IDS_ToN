@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quantum-Only FL-IDS | 18-Figure Research Dashboard</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+:root{--bg:#f1f5f9;--card:#fff;--ink:#0f172a;--muted:#64748b;--line:#e2e8f0;--purple:#7c3aed;--teal:#0d9488;--red:#dc2626;--green:#16a34a;--shadow:0 4px 16px rgba(0,0,0,0.06)}
+*{box-sizing:border-box} body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+.top{background:#0f172a;color:#fff;padding:30px 0 58px}
+.wrap{max-width:1280px;margin:auto;padding:0 24px}
+.eyebrow{font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:#a78bfa}
+h1{font-size:27px;margin:8px 0} .sub{font-size:14px;color:#cbd5e1;line-height:1.5;max-width:960px}
+.main{margin-top:-36px;padding-bottom:60px}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card,.panel{background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}
+.card{padding:16px 18px} .lab{font-size:11px;color:var(--muted);font-weight:700;text-transform:uppercase}
+.k{font-size:28px;font-weight:800;margin:6px 0 2px} .k.purple{color:var(--purple)} .k.teal{color:var(--teal)} .k.red{color:var(--red)} .k.green{color:var(--green)}
+.meta{font-size:12px;color:var(--muted)}
+.panel{padding:20px;margin-top:16px} .panel h2{font-size:17px;margin:0 0 4px} .desc{color:var(--muted);font-size:12.5px;margin-bottom:14px}
+.charts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px} .chartbox{height:310px;position:relative}
+.tablewrap{overflow:auto;border:1px solid var(--line);border-radius:8px}
+table{width:100%;border-collapse:collapse;font-size:12.5px} th{background:#f8fafc;color:#475569;font-size:11px;text-transform:uppercase;padding:10px 12px;text-align:left}
+td{padding:10px 12px;border-top:1px solid var(--line)} .num{font-variant-numeric:tabular-nums}
+.status{display:inline-flex;padding:3px 8px;border-radius:999px;font-size:10.5px;font-weight:700}
+.status.clean{background:#eff6ff;color:#1d4ed8} .status.safe{background:#f0fdf4;color:#15803d} .status.danger{background:#fef2f2;color:#b91c1c}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.figcard{border:1px solid var(--line);border-radius:10px;padding:10px;background:#fff}
+.figcard img{width:100%;height:auto;border-radius:6px;display:block}
+.figname{font-size:12px;font-weight:700;margin-bottom:8px;color:#334155}
+@media(max-width:980px){.cards,.charts,.gallery{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<div class="eyebrow">Quantum-Only Federated Intrusion Detection • ToN_IoT</div>
+<h1>Quantum FL-IDS: QVIC, QFAS, QCFI, QPAS, QTRA &amp; Hybrid PQC Dashboard</h1>
+<div class="sub">100% Quantum-Only benchmarking across 6 PennyLane quantum architectures, real ML-KEM-768 + ML-DSA-65 + AES-256-GCM cryptography, default.mixed NISQ noise channels, and all 18 generated publication figures.</div>
+</div></header>
+
+<main class="wrap main">
+<section class="cards">
+  <div class="card"><div class="lab">Proposed QVIC Accuracy</div><div class="k purple">97.10%</div><div class="meta">ROC-AUC: 0.9913 | 4 Qubits</div></div>
+  <div class="card"><div class="lab">Best Other Quantum Model</div><div class="k teal">94.40%</div><div class="meta">8-Qubit Hybrid QNN (8Q)</div></div>
+  <div class="card"><div class="lab">FedAvg Under 10x Scaling</div><div class="k red">62.10%</div><div class="meta">F1: 0.7550 (Vulnerable)</div></div>
+  <div class="card"><div class="lab">QTRA Quantum Recovery</div><div class="k green">95.30%</div><div class="meta">F1: 0.9697 (QCFI-Weighted)</div></div>
+</section>
+
+<section class="panel">
+  <h2>1. Quantum-Only Model Comparison (ToN_IoT)</h2>
+  <div class="desc">All 6 models are trained and evaluated on the same stratified train/test split using PennyLane.</div>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Quantum Model</th><th>Qubits</th><th>Params</th><th>Accuracy</th><th>Precision</th><th>Recall</th><th>F1-Score</th><th>ROC-AUC</th><th>Train Time</th></tr></thead>
+    <tbody><tr>
+          <td><b>QVIC (Proposed, 4Q)</b></td>
+          <td class="num">4</td>
+          <td class="num">41</td>
+          <td class="num"><b>97.10%</b></td>
+          <td class="num">0.9909</td>
+          <td class="num">0.9719</td>
+          <td class="num">0.9813</td>
+          <td class="num">0.9913</td>
+          <td class="num">5.33 s</td>
+        </tr><tr>
+          <td><b>Data-Reuploading QNN (4Q)</b></td>
+          <td class="num">4</td>
+          <td class="num">41</td>
+          <td class="num"><b>89.70%</b></td>
+          <td class="num">0.9096</td>
+          <td class="num">0.9642</td>
+          <td class="num">0.9361</td>
+          <td class="num">0.9599</td>
+          <td class="num">3.52 s</td>
+        </tr><tr>
+          <td><b>8-Qubit Hybrid QNN (8Q)</b></td>
+          <td class="num">8</td>
+          <td class="num">51</td>
+          <td class="num"><b>94.40%</b></td>
+          <td class="num">0.9449</td>
+          <td class="num">0.9860</td>
+          <td class="num">0.9650</td>
+          <td class="num">0.9659</td>
+          <td class="num">7.72 s</td>
+        </tr><tr>
+          <td><b>Amplitude-VQC (4Q, 16F)</b></td>
+          <td class="num">4</td>
+          <td class="num">41</td>
+          <td class="num"><b>93.80%</b></td>
+          <td class="num">0.9423</td>
+          <td class="num">0.9808</td>
+          <td class="num">0.9612</td>
+          <td class="num">0.9815</td>
+          <td class="num">3.01 s</td>
+        </tr><tr>
+          <td><b>Angle-VQC Baseline (4Q)</b></td>
+          <td class="num">4</td>
+          <td class="num">24</td>
+          <td class="num"><b>85.50%</b></td>
+          <td class="num">0.8948</td>
+          <td class="num">0.9234</td>
+          <td class="num">0.9089</td>
+          <td class="num">0.7735</td>
+          <td class="num">1.90 s</td>
+        </tr><tr>
+          <td><b>ZZ-Kernel QSVM (4Q)</b></td>
+          <td class="num">4</td>
+          <td class="num">1200</td>
+          <td class="num"><b>90.00%</b></td>
+          <td class="num">0.9110</td>
+          <td class="num">0.9668</td>
+          <td class="num">0.9380</td>
+          <td class="num">0.9752</td>
+          <td class="num">0.08 s</td>
+        </tr></tbody>
+  </table></div>
+</section>
+
+<section class="charts">
+  <div class="panel"><h2>Quantum Model Accuracy &amp; ROC-AUC (%)</h2><div class="chartbox"><canvas id="qChart"></canvas></div></div>
+  <div class="panel"><h2>NISQ Noise Degradation (default.mixed)</h2><div class="chartbox"><canvas id="nChart"></canvas></div></div>
+</section>
+
+<section class="charts">
+  <div class="panel"><h2>6-Component Quantum Ablation (10x Attack)</h2><div class="chartbox"><canvas id="aChart"></canvas></div></div>
+  <div class="panel"><h2>PQC Wire Overhead (5 Clients)</h2><div class="chartbox"><canvas id="pChart"></canvas></div></div>
+</section>
+
+<section class="panel">
+  <h2>2. Quantum Federated Aggregation Resilience (QVIC 4-Qubit)</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Attack</th><th>Aggregator</th><th>Accuracy</th><th>F1-Score</th><th>ROC-AUC</th><th>Val Loss</th></tr></thead>
+    <tbody><tr>
+          <td><span class="status clean">clean</span></td>
+          <td><b>FEDAVG</b></td>
+          <td class="num"><b>95.70%</b></td>
+          <td class="num">0.9722</td>
+          <td class="num">0.9876</td>
+          <td class="num">0.1337</td>
+        </tr><tr>
+          <td><span class="status clean">clean</span></td>
+          <td><b>MEDIAN</b></td>
+          <td class="num"><b>95.40%</b></td>
+          <td class="num">0.9703</td>
+          <td class="num">0.9863</td>
+          <td class="num">0.1383</td>
+        </tr><tr>
+          <td><span class="status clean">clean</span></td>
+          <td><b>TRIMMED</b></td>
+          <td class="num"><b>95.60%</b></td>
+          <td class="num">0.9717</td>
+          <td class="num">0.9856</td>
+          <td class="num">0.1337</td>
+        </tr><tr>
+          <td><span class="status clean">clean</span></td>
+          <td><b>QTRA</b></td>
+          <td class="num"><b>95.50%</b></td>
+          <td class="num">0.9709</td>
+          <td class="num">0.9835</td>
+          <td class="num">0.1367</td>
+        </tr><tr>
+          <td><span class="status danger">label_flip</span></td>
+          <td><b>FEDAVG</b></td>
+          <td class="num"><b>94.80%</b></td>
+          <td class="num">0.9672</td>
+          <td class="num">0.9792</td>
+          <td class="num">0.2020</td>
+        </tr><tr>
+          <td><span class="status safe">label_flip</span></td>
+          <td><b>MEDIAN</b></td>
+          <td class="num"><b>95.10%</b></td>
+          <td class="num">0.9684</td>
+          <td class="num">0.9859</td>
+          <td class="num">0.1336</td>
+        </tr><tr>
+          <td><span class="status safe">label_flip</span></td>
+          <td><b>TRIMMED</b></td>
+          <td class="num"><b>94.90%</b></td>
+          <td class="num">0.9669</td>
+          <td class="num">0.9839</td>
+          <td class="num">0.1533</td>
+        </tr><tr>
+          <td><span class="status safe">label_flip</span></td>
+          <td><b>QTRA</b></td>
+          <td class="num"><b>95.40%</b></td>
+          <td class="num">0.9704</td>
+          <td class="num">0.9855</td>
+          <td class="num">0.1334</td>
+        </tr><tr>
+          <td><span class="status danger">scale10</span></td>
+          <td><b>FEDAVG</b></td>
+          <td class="num"><b>62.10%</b></td>
+          <td class="num">0.7550</td>
+          <td class="num">0.4196</td>
+          <td class="num">0.7675</td>
+        </tr><tr>
+          <td><span class="status safe">scale10</span></td>
+          <td><b>MEDIAN</b></td>
+          <td class="num"><b>95.20%</b></td>
+          <td class="num">0.9692</td>
+          <td class="num">0.9838</td>
+          <td class="num">0.1429</td>
+        </tr><tr>
+          <td><span class="status safe">scale10</span></td>
+          <td><b>TRIMMED</b></td>
+          <td class="num"><b>95.10%</b></td>
+          <td class="num">0.9684</td>
+          <td class="num">0.9866</td>
+          <td class="num">0.1299</td>
+        </tr><tr>
+          <td><span class="status safe">scale10</span></td>
+          <td><b>QTRA</b></td>
+          <td class="num"><b>95.30%</b></td>
+          <td class="num">0.9697</td>
+          <td class="num">0.9844</td>
+          <td class="num">0.1376</td>
+        </tr></tbody>
+  </table></div>
+</section>
+
+<section class="panel">
+  <h2>3. Measured Post-Quantum Cryptography (FIPS 203 &amp; FIPS 204)</h2>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Operation</th><th>Category</th><th>Time / Client</th><th>Time (5 Clients)</th><th>Bytes / Client</th><th>Bytes (5 Clients)</th></tr></thead>
+    <tbody><tr>
+          <td><b>X25519 (Legacy Classical)</b></td>
+          <td>Key Exchange</td>
+          <td class="num">0.158 ms</td>
+          <td class="num">0.792 ms</td>
+          <td class="num">32 B</td>
+          <td class="num">160 B</td>
+        </tr><tr>
+          <td><b>ML-KEM-768 (Pure PQC, FIPS 203)</b></td>
+          <td>Key Exchange</td>
+          <td class="num">17.136 ms</td>
+          <td class="num">85.678 ms</td>
+          <td class="num">1,088 B</td>
+          <td class="num">5,440 B</td>
+        </tr><tr>
+          <td><b>Hybrid (X25519 + ML-KEM-768)</b></td>
+          <td>Key Exchange</td>
+          <td class="num">15.510 ms</td>
+          <td class="num">77.551 ms</td>
+          <td class="num">1,120 B</td>
+          <td class="num">5,600 B</td>
+        </tr><tr>
+          <td><b>Ed25519 Sign+Verify</b></td>
+          <td>Signature</td>
+          <td class="num">0.152 ms</td>
+          <td class="num">0.761 ms</td>
+          <td class="num">64 B</td>
+          <td class="num">320 B</td>
+        </tr><tr>
+          <td><b>ML-DSA-65 Sign+Verify (FIPS 204)</b></td>
+          <td>Signature</td>
+          <td class="num">9.720 ms</td>
+          <td class="num">48.601 ms</td>
+          <td class="num">3,309 B</td>
+          <td class="num">16,545 B</td>
+        </tr><tr>
+          <td><b>Hybrid Sig (Ed25519+ML-DSA-65)</b></td>
+          <td>Signature</td>
+          <td class="num">10.884 ms</td>
+          <td class="num">54.418 ms</td>
+          <td class="num">3,379 B</td>
+          <td class="num">16,895 B</td>
+        </tr><tr>
+          <td><b>AES-256-GCM Enc+Dec</b></td>
+          <td>Symmetric Cipher</td>
+          <td class="num">0.014 ms</td>
+          <td class="num">0.071 ms</td>
+          <td class="num">192 B</td>
+          <td class="num">960 B</td>
+        </tr></tbody>
+  </table></div>
+</section>
+
+<section class="panel">
+  <h2>4. All 18 Quantum Output Figures (results/graphs/)</h2>
+  <div class="desc">Click any figure to open full-resolution PNG.</div>
+  <div class="gallery"><div class="figcard">
+          <div class="figname">Fig01 Dataset Class Distribution</div>
+          <a href="../results/graphs/fig01_dataset_class_distribution.png" target="_blank"><img src="../results/graphs/fig01_dataset_class_distribution.png" alt="fig01_dataset_class_distribution.png" loading="lazy"></a>
+        </div><div class="figcard">
+          <div class="figname">Fig02 Qtep Quantum Preprocessing</div>
+          <a href="../results/graphs/fig02_qtep_quantum_preprocessing.png" target="_blank"><img src="../results/graphs/fig02_qtep_quantum_preprocessing.png" alt="fig02_qtep_quantum_preprocessing.png" loading="lazy"></a>
+        </div><div class="figcard">
+          <div class="figname">Fig03 Qfas Feature Importance</div>
+          <a href="../results/graphs/fig03_qfas_feature_importance.png" target="_blank"><img src="../results/graphs/fig03_qfas_feature_importance.png" alt="fig03_qfas_feature_importance.png" loading="lazy"></a>
+        </div><div class="figcard">
+          <div class="figname">Fig04 Qfas Feature Selection Performance</div>
+          <a href="../results/graphs/fig04_qfas_feature_selection_performance.png" target="_blank"><img src="../results/graphs/fig04_qfas_feature_selection_performance.png" alt="fig04_qfas_feature_selection_performance.png" loading="lazy"></a>
+        </div><div class="figcard">
+          <div class="figname">Fig05 Quantum Classifier Comparison</div>
+          <a href="../results/graphs/fig05_quantum_classifier_comparison.png" target="_blank"><img src="../results/graphs/fig05_quantum_classifier_comparison.png" alt="fig05_quantum_classifier_comparison.png" loading="lazy"></a>
+        </div><div class="figcard">
+          <div class="figname">Fig06 Quantum Roc Curves</div>
+          <a href="../results/graphs/fig06_quantum_roc_curves.png" target="_blank"><img src="../results/graphs/fig06_quantum_roc_curves.png" alt="fig06_quantum_roc_curves.png" loading="lazy"></a>
+        </div><div class="figcard">
+          <div class="figname">Fig07 Qvic Confusion Matrix</div>
+          <a href="../results/graphs/fig07_qvic_confusion_matrix.png" target="_blank"><img src="../results/graphs/fig07_qvic_confusion_matrix.png" alt="fig07_qvic_confusion_matrix.png" loading="lazy"></a>
+        </div><div class="figcard">
+          <div class="figname">Fig08 Federated Quantum Accuracy</div>
+          <a href="../results/graphs/fig08_federated_quantum_accuracy.png" target="_blank"><img src="../results/graphs/fig08_federated_quantum_accuracy.png" alt="fig08_federated_quantum_accuracy.png" loading="lazy"></a>
+        </div><div class="figcard">
+          <div class="figname">Fig09 Federated Quantum Loss</div>
+          <a href="../results/graphs/fig09_federated_quantum_loss.png" target="_blank"><img src="../results/graphs/fig09_federated_quantum_loss.png" alt="fig09_federated_quantum_loss.png" loading="lazy"></a>
+        </div><div class="figcard">
+          <div class="figname">Fig10 Qcfi Integrity Scores</div>
+          <a href="../results/graphs/fig10_qcfi_integrity_scores.png" target="_blank"><img src="../results/graphs/fig10_qcfi_integrity_scores.png" alt="fig10_qcfi_integrity_scores.png" loading="lazy"></a>
+        </div><div class="figcard">
+          <div class="figname">Fig11 Qtra Client Aggregation Weights</div>
+          <a href="../results/graphs/fig11_qtra_client_aggregation_weights.png" target="_blank"><img src="../results/graphs/fig11_qtra_client_aggregation_weights.png" alt="fig11_qtra_client_aggregation_weights.png" loading="lazy"></a>
+        </div><div class="figcard">
+          <div class="figname">Fig12 Qtra Robust Aggregation Comparison</div>
+          <a href="../results/graphs/fig12_qtra_robust_aggregation_comparison.png" target="_blank"><img src="../results/graphs/fig12_qtra_robust_aggregation_comparison.png" alt="fig12_qtra_robust_aggregation_comparison.png" loading="lazy"></a>
+        </div><div class="figcard">
+          <div class="figname">Fig13 Qpas Selection Heatmap</div>
+          <a href="../results/graphs/fig13_qpas_selection_heatmap.png" target="_blank"><img src="../results/graphs/fig13_qpas_selection_heatmap.png" alt="fig13_qpas_selection_heatmap.png" loading="lazy"></a>
+        </div><div class="figcard">
+          <div class="figname">Fig14 Qpas Client Selection Comparison</div>
+          <a href="../results/graphs/fig14_qpas_client_selection_comparison.png" target="_blank"><img src="../results/graphs/fig14_qpas_client_selection_comparison.png" alt="fig14_qpas_client_selection_comparison.png" loading="lazy"></a>
+        </div><div class="figcard">
+          <div class="figname">Fig15 Pqc Execution Time</div>
+          <a href="../results/graphs/fig15_pqc_execution_time.png" target="_blank"><img src="../results/graphs/fig15_pqc_execution_time.png" alt="fig15_pqc_execution_time.png" loading="lazy"></a>
+        </div><div class="figcard">
+          <div class="figname">Fig16 Pqc Communication Overhead</div>
+          <a href="../results/graphs/fig16_pqc_communication_overhead.png" target="_blank"><img src="../results/graphs/fig16_pqc_communication_overhead.png" alt="fig16_pqc_communication_overhead.png" loading="lazy"></a>
+        </div><div class="figcard">
+          <div class="figname">Fig17 Quantum Overall Performance</div>
+          <a href="../results/graphs/fig17_quantum_overall_performance.png" target="_blank"><img src="../results/graphs/fig17_quantum_overall_performance.png" alt="fig17_quantum_overall_performance.png" loading="lazy"></a>
+        </div><div class="figcard">
+          <div class="figname">Fig18 Quantum Ablation Study</div>
+          <a href="../results/graphs/fig18_quantum_ablation_study.png" target="_blank"><img src="../results/graphs/fig18_quantum_ablation_study.png" alt="fig18_quantum_ablation_study.png" loading="lazy"></a>
+        </div></div>
+</section>
+</main>
+
+<script>
+const D = {"models": ["QVIC (Proposed, 4Q)", "Data-Reuploading QNN (4Q)", "8-Qubit Hybrid QNN (8Q)", "Amplitude-VQC (4Q, 16F)", "Angle-VQC Baseline (4Q)", "ZZ-Kernel QSVM (4Q)"], "acc": [97.1, 89.7, 94.4, 93.8, 85.5, 90.0], "f1": [98.13, 93.61, 96.5, 96.12, 90.89, 93.8], "auc": [99.13, 95.99, 96.59, 98.15, 77.35, 97.52], "noise_p": [0.0, 0.01, 0.02, 0.05, 0.08, 0.12, 0.16, 0.2], "noise_qvic": [98.75, 98.75, 97.5, 81.25, 81.25, 81.25, 81.25, 81.25], "noise_ang": [88.75, 88.75, 88.75, 87.5, 88.75, 87.5, 87.5, 90.0], "pqc_ops": ["X25519 (Legacy Classical)", "ML-KEM-768 (Pure PQC, FIPS 203)", "Hybrid (X25519 + ML-KEM-768)", "Ed25519 Sign+Verify", "ML-DSA-65 Sign+Verify (FIPS 204)", "Hybrid Sig (Ed25519+ML-DSA-65)", "AES-256-GCM Enc+Dec"], "pqc_bytes": [160, 5440, 5600, 320, 16545, 16895, 960], "abl_cfg": ["1. Baseline Angle-VQC (FedAvg, Under 10x Attack)", "2. +QTEP Dual-Axis QVIC (FedAvg, Under Attack)", "3. +QFAS Feature Sel. (FedAvg, Under Attack)", "4. +QCFI + QTRA (Robust Quantum Agg.)", "5. Full Framework (+QPAS + Hybrid PQC)"], "abl_acc": [84.8, 78.7, 62.1, 95.3, 94.7]};
+new Chart(document.getElementById('qChart'), {
+  type:'bar',
+  data:{labels:D.models, datasets:[
+    {label:'Accuracy (%)', data:D.acc, backgroundColor:'#7c3aed', borderRadius:5},
+    {label:'ROC-AUC (x100)', data:D.auc, backgroundColor:'#0d9488', borderRadius:5}
+  ]},
+  options:{maintainAspectRatio:false, scales:{y:{min:50, max:100}}}
+});
+new Chart(document.getElementById('nChart'), {
+  type:'line',
+  data:{labels:D.noise_p.map(p=>'p='+p), datasets:[
+    {label:'QVIC (4Q)', data:D.noise_qvic, borderColor:'#7c3aed', tension:0.2},
+    {label:'Angle-VQC (4Q)', data:D.noise_ang, borderColor:'#dc2626', borderDash:[5,5], tension:0.2}
+  ]},
+  options:{maintainAspectRatio:false, scales:{y:{min:40, max:100}}}
+});
+new Chart(document.getElementById('aChart'), {
+  type:'bar',
+  data:{labels:D.abl_cfg, datasets:[{label:'Accuracy (%)', data:D.abl_acc, backgroundColor:'#2563eb', borderRadius:5}]},
+  options:{maintainAspectRatio:false, scales:{y:{min:40, max:100}}}
+});
+new Chart(document.getElementById('pChart'), {
+  type:'bar',
+  data:{labels:D.pqc_ops, datasets:[{label:'Bytes (5 Clients)', data:D.pqc_bytes, backgroundColor:'#0d9488', borderRadius:5}]},
+  options:{maintainAspectRatio:false}
+});
+</script>
+</body></html>

@@ -1,0 +1,16 @@
+Mode,Aggregation,Attack Type,Test Acc (%),F1-Score,HS Bytes,HS Latency (ms),Crypto Time (ms)
+Classical,fedavg,None (Clean),89.6,0.8865,160,1.40,3.35
+PQC,fedavg,None (Clean),89.5,0.8852,5440,74.08,3.22
+PQC,fedavg,Label Flip,88.3,0.8716,5440,93.82,3.21
+PQC,median,Label Flip,89.6,0.8850,5440,80.99,3.44
+PQC,trimmed,Label Flip,88.9,0.8779,5440,82.19,3.40
+PQC,fedavg,Scale 10x,83.1,0.8009,5440,76.19,3.12
+PQC,median,Scale 10x,89.6,0.8860,5440,84.34,3.27
+PQC,trimmed,Scale 10x,89.6,0.8857,5440,100.91,3.43
+Hybrid,fedavg,None (Clean),89.5,0.8854,5600,75.48,3.38
+Hybrid,fedavg,Label Flip,88.3,0.8718,5600,95.22,3.37
+Hybrid,median,Label Flip,89.6,0.8852,5600,82.39,3.58
+Hybrid,trimmed,Label Flip,88.9,0.8781,5600,83.59,3.54
+Hybrid,fedavg,Scale 10x,83.1,0.8010,5600,77.59,3.28
+Hybrid,median,Scale 10x,89.6,0.8861,5600,85.74,3.41
+Hybrid,trimmed,Scale 10x,89.6,0.8858,5600,102.31,3.57

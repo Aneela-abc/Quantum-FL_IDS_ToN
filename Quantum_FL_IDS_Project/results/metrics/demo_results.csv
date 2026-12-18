@@ -1,0 +1,8 @@
+mode,aggregation,attack,test_acc,f1,hs_ms,hs_bytes
+HYBRID,fedavg,clean,63.35,0.5095,186.24,5600
+HYBRID,fedavg,label_flip,64.63,0.5363,161.57,5600
+HYBRID,median,label_flip,63.35,0.5095,173.57,5600
+HYBRID,trimmed,label_flip,63.35,0.5095,171.94,5600
+HYBRID,fedavg,scale10,63.35,0.5076,138.06,5600
+HYBRID,median,scale10,63.35,0.5095,145.18,5600
+HYBRID,trimmed,scale10,63.35,0.5095,156.59,5600

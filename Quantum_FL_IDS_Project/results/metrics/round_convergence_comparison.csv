@@ -1,0 +1,25 @@
+round,model,accuracy,f1
+1,Logistic Regression (5 params),0.903,0.8860164512338425
+2,Logistic Regression (5 params),0.9,0.882903981264637
+3,Logistic Regression (5 params),0.897,0.8798133022170361
+4,Logistic Regression (5 params),0.895,0.8777648428405123
+5,Logistic Regression (5 params),0.894,0.8767441860465116
+6,Logistic Regression (5 params),0.893,0.8760139049826188
+7,Logistic Regression (5 params),0.893,0.8763005780346821
+8,Logistic Regression (5 params),0.893,0.8763005780346821
+1,Classical 2-Layer NN (25 params),0.268,0.2781065088757396
+2,Classical 2-Layer NN (25 params),0.916,0.9066666666666666
+3,Classical 2-Layer NN (25 params),0.922,0.9129464285714286
+4,Classical 2-Layer NN (25 params),0.924,0.9155555555555556
+5,Classical 2-Layer NN (25 params),0.926,0.917960088691796
+6,Classical 2-Layer NN (25 params),0.926,0.917960088691796
+7,Classical 2-Layer NN (25 params),0.926,0.917960088691796
+8,Classical 2-Layer NN (25 params),0.927,0.9191583610188261
+1,4-Qubit VQC (24 params),0.49333333333333335,0.09523809523809523
+2,4-Qubit VQC (24 params),0.5,0.0963855421686747
+3,4-Qubit VQC (24 params),0.5,0.0963855421686747
+4,4-Qubit VQC (24 params),0.5133333333333333,0.12048192771084337
+5,4-Qubit VQC (24 params),0.5,0.11764705882352941
+6,4-Qubit VQC (24 params),0.5,0.13793103448275862
+7,4-Qubit VQC (24 params),0.6333333333333333,0.5045045045045045
+8,4-Qubit VQC (24 params),0.7533333333333333,0.7175572519083969

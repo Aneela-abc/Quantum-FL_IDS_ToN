@@ -1,0 +1,10 @@
+{
+  "dataset": "ToN_IoT",
+  "total_raw_records": 211043,
+  "raw_normal": 50000,
+  "raw_attack": 161043,
+  "train_samples": 2500,
+  "test_samples": 1000,
+  "encoded_features": 99,
+  "n_clients": 5
+}

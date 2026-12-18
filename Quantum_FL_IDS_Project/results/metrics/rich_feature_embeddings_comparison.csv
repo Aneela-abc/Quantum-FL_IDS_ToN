@@ -1,0 +1,4 @@
+method,features_processed,qubits_used,quantum_parameters,information_retention,test_accuracy,f1_score
+Baseline 4-PCA Angle Embedding,4,4,24,Linear 4-component projection (~82% variance),89.5,0.8854
+16-Feature Amplitude Embedding,16,4,24,Full 16 continuous flow dynamics (2^4 superposition states),88.8,0.88
+Trainable Classical-Quantum Hybrid,121,8,24,Learned non-linear projection of all 41 traffic attributes,89.2,0.884

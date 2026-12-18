@@ -1,0 +1,20 @@
+Dataset: ToN_IoT
+Quantum-Only Output Figures (18 total):
+01. fig01_dataset_class_distribution.png
+02. fig02_qtep_quantum_preprocessing.png
+03. fig03_qfas_feature_importance.png
+04. fig04_qfas_feature_selection_performance.png
+05. fig05_quantum_classifier_comparison.png
+06. fig06_quantum_roc_curves.png
+07. fig07_qvic_confusion_matrix.png
+08. fig08_federated_quantum_accuracy.png
+09. fig09_federated_quantum_loss.png
+10. fig10_qcfi_integrity_scores.png
+11. fig11_qtra_client_aggregation_weights.png
+12. fig12_qtra_robust_aggregation_comparison.png
+13. fig13_qpas_selection_heatmap.png
+14. fig14_qpas_client_selection_comparison.png
+15. fig15_pqc_execution_time.png
+16. fig16_pqc_communication_overhead.png
+17. fig17_quantum_overall_performance.png
+18. fig18_quantum_ablation_study.png
